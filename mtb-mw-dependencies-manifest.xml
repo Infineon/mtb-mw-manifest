@@ -306,6 +306,31 @@
         </dependees>
       </version>
       <version>
+        <commit>release-v1.9.0</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+          <dependee>
+            <id>core-make</id>
+            <commit>release-v3.10.0</commit>
+          </dependee>
+          <dependee>
+            <id>async-transfer</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
         <commit>release-v1.8.0</commit>
         <dependees>
           <dependee>
@@ -569,7 +594,32 @@
           </dependee>
           <dependee>
             <id>device-db</id>
-            <commit>release-v4.41.0</commit>
+            <commit>release-v4.42.0</commit>
+          </dependee>
+          <dependee>
+            <id>core-make</id>
+            <commit>release-v3.10.0</commit>
+          </dependee>
+          <dependee>
+            <id>async-transfer</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>release-v1.2.1</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v1.2.0</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>release-v4.42.0</commit>
           </dependee>
           <dependee>
             <id>core-make</id>
@@ -642,6 +692,31 @@
     <versions>
       <version>
         <commit>latest-v1.X</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+          <dependee>
+            <id>core-make</id>
+            <commit>release-v3.10.0</commit>
+          </dependee>
+          <dependee>
+            <id>async-transfer</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v1.9.0</commit>
         <dependees>
           <dependee>
             <id>cmsis</id>
@@ -946,6 +1021,31 @@
         </dependees>
       </version>
       <version>
+        <commit>release-v1.3.0</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+          <dependee>
+            <id>core-make</id>
+            <commit>release-v3.10.0</commit>
+          </dependee>
+          <dependee>
+            <id>async-transfer</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
         <commit>release-v1.2.0</commit>
         <dependees>
           <dependee>
@@ -1058,6 +1158,19 @@
     <versions>
       <version>
         <commit>latest-v3.X</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v3.26.0</commit>
         <dependees>
           <dependee>
             <id>cmsis</id>
@@ -1654,6 +1767,19 @@
     <versions>
       <version>
         <commit>latest-v2.X</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v2.23.0</commit>
         <dependees>
           <dependee>
             <id>cmsis</id>
@@ -6076,7 +6202,16 @@
         <dependees>
           <dependee>
             <id>ifx-tf-psa-port</id>
-            <commit>release-v1.2.100</commit>
+            <commit>release-v1.2.200</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v1.2.200</commit>
+        <dependees>
+          <dependee>
+            <id>ifx-tf-psa-port</id>
+            <commit>release-v1.2.200</commit>
           </dependee>
         </dependees>
       </version>
@@ -6099,7 +6234,7 @@
         <dependees>
           <dependee>
             <id>ifx-tf-m-port</id>
-            <commit>release-v2.3.500</commit>
+            <commit>release-v2.3.700</commit>
           </dependee>
           <dependee>
             <id>mtb-srf</id>
@@ -6123,7 +6258,40 @@
           </dependee>
           <dependee>
             <id>ifx-tf-psa-crypto</id>
-            <commit>release-v1.2.100</commit>
+            <commit>release-v1.2.200</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v2.3.700</commit>
+        <dependees>
+          <dependee>
+            <id>ifx-tf-m-port</id>
+            <commit>release-v2.3.700</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>release-v1.2.1</commit>
+          </dependee>
+          <dependee>
+            <id>cy-mbedtls-acceleration</id>
+            <commit>release-v3.2.0</commit>
+          </dependee>
+          <dependee>
+            <id>t_cose</id>
+            <commit>v2.0-alpha-2</commit>
+          </dependee>
+          <dependee>
+            <id>QCBOR</id>
+            <commit>v1.2</commit>
+          </dependee>
+          <dependee>
+            <id>tf-m-extras</id>
+            <commit>804aa17</commit>
+          </dependee>
+          <dependee>
+            <id>ifx-tf-psa-crypto</id>
+            <commit>release-v1.2.200</commit>
           </dependee>
         </dependees>
       </version>
@@ -6229,6 +6397,15 @@
     <versions>
       <version>
         <commit>latest-v2.X</commit>
+        <dependees>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>release-v1.2.1</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v2.3.700</commit>
         <dependees>
           <dependee>
             <id>mtb-srf</id>

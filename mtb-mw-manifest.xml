@@ -533,7 +533,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>CY8CKIT-028-EPD</name>
     <id>CY8CKIT-028-EPD</id>
     <uri>https://github.com/cypresssemiconductorco/CY8CKIT-028-EPD</uri>
@@ -568,7 +568,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>CY8CKIT-028-SENSE</name>
     <id>CY8CKIT-028-SENSE</id>
     <uri>https://github.com/Infineon/CY8CKIT-028-SENSE</uri>
@@ -733,7 +733,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="mcu_gp hal [bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5] [cat1a, cat1c, cyw20829, cyw89829]">
     <name>rgb-led</name>
     <id>rgb-led</id>
     <uri>https://github.com/cypresssemiconductorco/rgb-led</uri>
@@ -773,7 +773,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>audio-codec-ak4954a</name>
     <id>audio-codec-ak4954a</id>
     <uri>https://github.com/cypresssemiconductorco/audio-codec-ak4954a</uri>
@@ -803,7 +803,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>audio-codec-wm8960</name>
     <id>audio-codec-wm8960</id>
     <uri>https://github.com/Infineon/audio-codec-wm8960</uri>
@@ -823,7 +823,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="mcu_gp hal [bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5] [cat1a, cat1c, cyw20829, cyw89829]">
     <name>display-eink-e2271cs021</name>
     <id>display-eink-e2271cs021</id>
     <uri>https://github.com/cypresssemiconductorco/display-eink-e2271cs021</uri>
@@ -853,7 +853,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="mcu_gp hal [bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5] [cat1a, cat1c, cyw20829, cyw89829]">
     <name>display-oled-ssd1306</name>
     <id>display-oled-ssd1306</id>
     <uri>https://github.com/cypresssemiconductorco/display-oled-ssd1306</uri>
@@ -888,7 +888,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="mcu_gp hal [bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5] [cat1a, cat1c, cyw20829, cyw89829]">
     <name>display-tft-st7789v</name>
     <id>display-tft-st7789v</id>
     <uri>https://github.com/cypresssemiconductorco/display-tft-st7789v</uri>
@@ -913,7 +913,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>sensor-light</name>
     <id>sensor-light</id>
     <uri>https://github.com/cypresssemiconductorco/sensor-light</uri>
@@ -943,7 +943,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>sensor-motion-bmi160</name>
     <id>sensor-motion-bmi160</id>
     <uri>https://github.com/cypresssemiconductorco/sensor-motion-bmi160</uri>
@@ -983,7 +983,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>sensor-orientation-bmx160</name>
     <id>sensor-orientation-bmx160</id>
     <uri>https://github.com/Infineon/sensor-orientation-bmx160</uri>
@@ -1013,7 +1013,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen6]">
     <name>sensor-xensiv-dps3xx</name>
     <id>sensor-xensiv-dps3xx</id>
     <uri>https://github.com/Infineon/sensor-xensiv-dps3xx</uri>
@@ -1038,7 +1038,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="mcu_gp hal [bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5] [cat1a, cat1c, cyw20829, cyw89829]">
     <name>thermistor</name>
     <id>thermistor</id>
     <uri>https://github.com/cypresssemiconductorco/thermistor</uri>
@@ -1492,7 +1492,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="usb_device [psoc6, cat2]">
     <name>usbdev</name>
     <id>usbdev</id>
     <uri>https://github.com/cypresssemiconductorco/usbdev</uri>
@@ -2341,7 +2341,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[cat1a, cat1b, cat1c] hal qspi">
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5] hal qspi">
     <name>serial-flash</name>
     <id>serial-flash</id>
     <uri>https://github.com/cypresssemiconductorco/serial-flash</uri>
@@ -2396,7 +2396,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x2, pse8x3, pse8x5, pse8x6] hal qspi">
+  <middleware req_capabilities_v2="[bsp_gen6] hal qspi">
     <name>serial-memory</name>
     <id>serial-memory</id>
     <uri>https://github.com/Infineon/serial-memory</uri>

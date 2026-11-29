@@ -311,6 +311,11 @@
         <desc>latest-v1.X</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
+        <desc>1.2.0 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0">
         <num>1.1.0 release</num>
         <commit>release-v1.1.0</commit>
         <desc>1.1.0 release</desc>
@@ -354,6 +359,11 @@
         <num>latest-v1.X</num>
         <commit>latest-v1.X</commit>
         <desc>latest-v1.X</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.9.0 release</num>
+        <commit>release-v1.9.0</commit>
+        <desc>1.9.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.8.0 release</num>
@@ -419,6 +429,11 @@
         <num>latest-v1.X</num>
         <commit>latest-v1.X</commit>
         <desc>latest-v1.X</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.9.0 release</num>
+        <commit>release-v1.9.0</commit>
+        <desc>1.9.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.8.0 release</num>
@@ -541,6 +556,11 @@
         <desc>latest-v1.X</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
+        <desc>1.3.0 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.2.0 release</num>
         <commit>release-v1.2.0</commit>
         <desc>1.2.0 release</desc>
@@ -569,6 +589,11 @@
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
         <desc>Latest 3.X release</desc>
+      </version>
+      <version flow_version="1.0,2.0" tools_min_version="3.0.0">
+        <num>3.26.0 release</num>
+        <commit>release-v3.26.0</commit>
+        <desc>3.26.0 release</desc>
       </version>
       <version flow_version="1.0,2.0" tools_min_version="3.0.0">
         <num>3.25.0 release</num>
@@ -803,6 +828,11 @@
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
         <desc>Latest 2.X release</desc>
+      </version>
+      <version flow_version="1.0,2.0" tools_min_version="3.0.0">
+        <num>2.23.0 release</num>
+        <commit>release-v2.23.0</commit>
+        <desc>2.23.0 release</desc>
       </version>
       <version flow_version="1.0,2.0" tools_min_version="3.0.0">
         <num>2.22.0 release</num>
@@ -1405,7 +1435,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[psc3p2, psc3m3, psc3m5, psc3p5]">
     <name>syspm-callbacks-psc3</name>
     <id>syspm-callbacks-psc3</id>
     <uri>https://github.com/Infineon/syspm-callbacks-psc3</uri>
@@ -1442,7 +1472,7 @@
     application to handle deep-sleep entry/exit of select peripherals.
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>cat1a</req_capabilities>
+    <req_capabilities>t2gbe flash_1088k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.8.0">
         <num>Latest 1.X release</num>
@@ -1465,7 +1495,7 @@
     application to handle deep-sleep entry/exit of select peripherals.
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>cat1a</req_capabilities>
+    <req_capabilities>t2gbe flash_4160k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.8.0">
         <num>Latest 1.X release</num>
@@ -1488,7 +1518,7 @@
     application to handle deep-sleep entry/exit of select peripherals.
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>t2gc2d flash_4160k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.7.0">
         <num>Latest 1.X release</num>
@@ -1511,7 +1541,7 @@
     application to handle deep-sleep entry/exit of select peripherals.
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>t2gc2d flash_6336k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.0.0">
         <num>Latest 1.X release</num>
@@ -1534,7 +1564,7 @@
     application to handle deep-sleep entry/exit of select peripherals.
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>xmc7000</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.0.0">
         <num>Latest 1.X release</num>
@@ -1557,7 +1587,7 @@
     application to handle deep-sleep entry/exit of select peripherals.
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>t2gbh flash_16768k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.7.0">
         <num>latest-v1.X</num>
@@ -1585,7 +1615,7 @@
     application to handle deep-sleep entry/exit of select peripherals.
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>t2gbh flash_8384k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.3.0">
         <num>latest-v1.X</num>
@@ -1608,7 +1638,7 @@
     application to handle deep-sleep entry/exit of select peripherals.
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>cat1a</req_capabilities>
+    <req_capabilities>xmc5000</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.5.0">
         <num>Latest 1.X release</num>
@@ -1622,7 +1652,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[psc3p2, psc3m3, psc3m5, psc3p5]">
     <name>mtb-hal-psc3</name>
     <id>mtb-hal-psc3</id>
     <uri>https://github.com/Infineon/mtb-hal-psc3</uri>
@@ -1671,7 +1701,7 @@
     the TRAVEO&trade; T2G Body High 16M MCU resources using the ModusToolbox&trade; Hardware Abstraction Layer.
     ]]></desc>
     <category>Core</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>t2gbh flash_16768k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.7.0">
         <num>latest-v1.X</num>
@@ -1694,7 +1724,7 @@
     the TRAVEO&trade; T2G Body Entry 1M MCU resources using the ModusToolbox&trade; Hardware Abstraction Layer.
     ]]></desc>
     <category>Core</category>
-    <req_capabilities>cat1a</req_capabilities>
+    <req_capabilities>t2gbe flash_1088k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.8.0">
         <num>Latest 1.X release</num>
@@ -1717,7 +1747,7 @@
     the TRAVEO&trade; T2G Body Entry 4M MCU resources using the ModusToolbox&trade; Hardware Abstraction Layer.
     ]]></desc>
     <category>Core</category>
-    <req_capabilities>cat1a</req_capabilities>
+    <req_capabilities>t2gbe flash_4160k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.8.0">
         <num>Latest 1.X release</num>
@@ -1740,7 +1770,7 @@
     the TRAVEO&trade; T2G Body High MCU resources using the ModusToolbox&trade; Hardware Abstraction Layer.
     ]]></desc>
     <category>Core</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>t2gbh flash_8384k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.3.0">
         <num>latest-v1.X</num>
@@ -1763,7 +1793,7 @@
     the TRAVEO&trade; T2G Cluster 6M MCU resources using the ModusToolbox&trade; Hardware Abstraction Layer.
     ]]></desc>
     <category>Core</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>t2gc2d flash_4160k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.7.0">
         <num>latest-v1.X</num>
@@ -1791,7 +1821,7 @@
     the TRAVEO&trade; T2G Cluster 6M MCU resources using the ModusToolbox&trade; Hardware Abstraction Layer.
     ]]></desc>
     <category>Core</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>t2gc2d flash_6336k</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.3.0">
         <num>Latest 1.X release</num>
@@ -1831,7 +1861,7 @@
     <uri>https://github.com/Infineon/mtb-hal-xmc72</uri>
     <desc><![CDATA[XMC&trade; Hardware Abstraction Layer package, provides a set of APIs to initialize, configure, and use the XMC&trade; MCU resources using the ModusToolbox&trade; Hardware Abstraction Layer.]]></desc>
     <category>Core</category>
-    <req_capabilities>cat1c</req_capabilities>
+    <req_capabilities>xmc7000</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.3.0">
         <num>Latest 1.X release</num>
@@ -2105,13 +2135,13 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="xmc5000">
     <name>mtb-hal-xmc5x</name>
     <id>mtb-hal-xmc5x</id>
     <uri>https://github.com/Infineon/mtb-hal-xmc5x</uri>
     <desc>XMC5000 Hardware Abstraction Layer package, provides a set of APIs to initialize, configure, and use the XMC5000 MCU resources using the ModusToolbox&#8482; Hardware Abstraction Layer.</desc>
     <category>Core</category>
-    <req_capabilities>cat1a</req_capabilities>
+    <req_capabilities>xmc5000</req_capabilities>
     <versions>
       <version flow_version="2.0" tools_min_version="3.5.0">
         <num>Latest 1.X release</num>
@@ -2167,6 +2197,11 @@
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.0.0">
+        <num>1.14.0 release</num>
+        <commit>release-v1.14.0</commit>
+        <desc>1.14.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.0.0">
         <num>1.13.1 release</num>
@@ -2319,6 +2354,11 @@
         <desc>Latest 1.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.6.0 release</num>
+        <commit>release-v1.6.0</commit>
+        <desc>1.6.0 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.5.0 release</num>
         <commit>release-v1.5.0</commit>
         <desc>1.5.0 release</desc>
@@ -2409,6 +2449,11 @@
         <desc>Latest 1.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.6.0 release</num>
+        <commit>release-v1.6.0</commit>
+        <desc>1.6.0 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.5.0 release</num>
         <commit>release-v1.5.0</commit>
         <desc>1.5.0 release</desc>
@@ -2452,6 +2497,11 @@
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
+        <desc>1.2.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.1.0 release</num>
@@ -4229,7 +4279,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>sensor-xensiv-bgt60cutrxx</name>
     <id>sensor-xensiv-bgt60cutrxx</id>
     <uri>https://github.com/Infineon/sensor-xensiv-bgt60cutrxx</uri>
@@ -4320,7 +4370,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>xensiv-radar-sensing</name>
     <id>xensiv-radar-sensing</id>
     <uri>https://github.com/cypresssemiconductorco/xensiv-radar-sensing</uri>
@@ -4711,7 +4761,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[fx2g3, fx3g2]">
     <name>usbfxstack</name>
     <id>usbfxstack</id>
     <uri>https://github.com/Infineon/usbfxstack</uri>
@@ -4722,7 +4772,7 @@
     developers efficiently manage and optimize their applications.<br>
     ]]></desc>
     <category>Middleware</category>
-    <req_capabilities>usb_device</req_capabilities>
+    <req_capabilities/>
     <versions>
       <version flow_version="2.0" tools_min_version="3.4.0">
         <num>Latest 1.X release</num>
@@ -5169,7 +5219,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>multi-half-bridge</name>
     <id>multi-half-bridge</id>
     <uri>https://github.com/Infineon/multi-half-bridge</uri>
@@ -5279,16 +5329,16 @@
             </ul>
             <div class="category">Recommended device support libraries:</div>
             <ul>
-              <li>mtb-pdl-cat1 &gt;= 3.24.0</li>
-              <li>mtb-pdl-cat2 &gt;= 2.22.0</li>
+              <li>mtb-pdl-cat1 &gt;= 3.26.0</li>
+              <li>mtb-pdl-cat2 &gt;= 2.23.0</li>
               <li>mtb-xmclib-cat3 &gt;= 4.7.0</li>
               <li>mtb-pdl-cat5 &gt;= 5.1.0</li>
               <li>mtb-dsl-psc1m3 &gt;= 1.0.0</li>
-              <li>mtb-dsl-psc3m6 &gt;= 1.1.0</li>
+              <li>mtb-dsl-psc3m6 &gt;= 1.0.0</li>
               <li>mtb-dsl-psc3m8 &gt;= 1.2.0</li>
               <li>mtb-dsl-pse8xxgo &gt;= 1.8.0</li>
               <li>mtb-dsl-pse8xxgp &gt;= 1.8.0</li>
-              <li>mtb-dsl-pse8x6 &gt;= 1.2.0</li>
+              <li>mtb-dsl-pse8x6 &gt;= 1.0.0</li>
             </ul>
             <div class="category">Additional Information:</div>
             <ul>
@@ -6646,7 +6696,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>sensor-humidity-sht3x</name>
     <id>sensor-humidity-sht3x</id>
     <uri>https://github.com/Infineon/sensor-humidity-sht3x</uri>
@@ -6688,12 +6738,12 @@
         <commit>release-v1.0.0</commit>
         <desc>1.0.0 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="hal">
+      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5] hal">
         <num>Latest 0.X release</num>
         <commit>latest-v0.X</commit>
         <desc>Latest 0.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="hal">
+      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5] hal">
         <num>0.5.0 release</num>
         <commit>release-v0.5.0</commit>
         <desc>0.5.0 release</desc>
@@ -6730,7 +6780,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen6]">
     <name>sensor-motion-bmi270</name>
     <id>sensor-motion-bmi270</id>
     <uri>https://github.com/Infineon/sensor-motion-bmi270</uri>
@@ -6818,7 +6868,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>SHIELD_XENSIV_A</name>
     <id>SHIELD_XENSIV_A</id>
     <uri>https://github.com/Infineon/SHIELD_XENSIV_A</uri>
@@ -6840,7 +6890,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen1,bsp_gen2,bsp_gen3,bsp_gen4,bsp_gen5]">
     <name>optiga-nbt-lib-c-mtb</name>
     <id>optiga-nbt-lib-c-mtb</id>
     <uri>https://github.com/Infineon/optiga-nbt-lib-c-mtb</uri>
@@ -6881,7 +6931,7 @@
     This repo contains the required Bluetooth&#174; firmware patch for Infineon AIROC&#8482; CYW20829B1 device.
     ]]></desc>
     <category>Bluetooth&#174;</category>
-    <req_capabilities>bt</req_capabilities>
+    <req_capabilities>bt cyw20829</req_capabilities>
     <versions>
       <version flow_version="1.0,2.0">
         <num>Latest 1.X release</num>
@@ -7680,6 +7730,11 @@
         <desc>Latest 2.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+        <num>2.3.700 release</num>
+        <commit>release-v2.3.700</commit>
+        <desc>2.3.700 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.500 release</num>
         <commit>release-v2.3.500</commit>
         <desc>2.3.500 release</desc>
@@ -7730,6 +7785,11 @@
         <desc>Latest 2.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+        <num>2.3.700 release</num>
+        <commit>release-v2.3.700</commit>
+        <desc>2.3.700 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.500 release</num>
         <commit>release-v2.3.500</commit>
         <desc>2.3.500 release</desc>
@@ -7760,6 +7820,11 @@
         <desc>Latest 2.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+        <num>2.3.700 release</num>
+        <commit>release-v2.3.700</commit>
+        <desc>2.3.700 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.500 release</num>
         <commit>release-v2.3.500</commit>
         <desc>2.3.500 release</desc>
@@ -7776,7 +7841,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
     <name>ifx-tf-psa-crypto</name>
     <id>ifx-tf-psa-crypto</id>
     <uri>https://github.com/Infineon/ifx-tf-psa-crypto</uri>
@@ -7790,13 +7855,18 @@
         <desc>Latest 1.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.2.200 release</num>
+        <commit>release-v1.2.200</commit>
+        <desc>1.2.200 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.2.100 release</num>
         <commit>release-v1.2.100</commit>
         <desc>1.2.100 release</desc>
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
     <name>ifx-tf-psa-port</name>
     <id>ifx-tf-psa-port</id>
     <uri>https://github.com/Infineon/ifx-tf-psa-port</uri>
@@ -7808,6 +7878,11 @@
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.2.200 release</num>
+        <commit>release-v1.2.200</commit>
+        <desc>1.2.200 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.2.100 release</num>
@@ -8519,7 +8594,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[bsp_gen6]">
     <name>sensor-xensiv-dps3xx</name>
     <id>sensor-xensiv-dps3xx</id>
     <uri>https://github.com/Infineon/sensor-xensiv-dps3xx</uri>
@@ -8554,7 +8629,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="mcu_gp i2c">
+  <middleware req_capabilities_v2="[bsp_gen6] mcu_gp i2c">
     <name>sensor-humidity-sht4x</name>
     <id>sensor-humidity-sht4x</id>
     <uri>https://github.com/Infineon/sensor-humidity-sht4x</uri>
