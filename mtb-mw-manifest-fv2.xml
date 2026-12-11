@@ -1652,6 +1652,29 @@
       </version>
     </versions>
   </middleware>
+  <middleware>
+    <name>biss-c</name>
+    <id>biss-c</id>
+    <uri>https://github.com/Infineon/biss-c</uri>
+    <desc><![CDATA[
+    The BiSS-C middleware provides a monitor-only (sniffer) implementation of the BiSS-C interface for XMC5000 devices.
+    It captures the data channel, CDS and CDM bits, measures the MA frequency, validates the CRC, and stores frames in a ring buffer.
+    ]]></desc>
+    <category>Middleware</category>
+    <req_capabilities>xmc5000</req_capabilities>
+    <versions>
+      <version flow_version="2.0" tools_min_version="3.9.0">
+        <num>Latest 1.X release</num>
+        <commit>latest-v1.X</commit>
+        <desc>Latest 1.X release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.9.0">
+        <num>1.0.0 release</num>
+        <commit>release-v1.0.0</commit>
+        <desc>1.0.0 release</desc>
+      </version>
+    </versions>
+  </middleware>
   <middleware req_capabilities_v2="[psc3p2, psc3m3, psc3m5, psc3p5]">
     <name>mtb-hal-psc3</name>
     <id>mtb-hal-psc3</id>
