@@ -1305,7 +1305,7 @@
         <ul>
           <li><a href="https://github.com/Infineon/dfu/blob/master/README.md">DFU Middleware Library README.md</a></li>
           <li><a href="https://github.com/Infineon/dfu/blob/master/RELEASE.md">DFU Middleware Library RELEASE.md</a></li>
-          <li><a href="https://infineon.github.io/dfu/html/modules.html">DFU Middleware Library API reference guide</a></li>
+          <li><a href="https://infineon.github.io/dfu/html/index.html">DFU Middleware Library API reference guide</a></li>
         </ul>
     ]]></desc>
     <category>Middleware</category>

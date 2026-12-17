@@ -311,6 +311,11 @@
         <desc>latest-v1.X</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
+        <desc>1.3.0 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0">
         <num>1.2.0 release</num>
         <commit>release-v1.2.0</commit>
         <desc>1.2.0 release</desc>
@@ -341,6 +346,11 @@
         <desc>latest-v1.X</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0">
+        <num>1.3.0 release</num>
+        <commit>release-v1.3.0</commit>
+        <desc>1.3.0 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0">
         <num>1.2.0 release</num>
         <commit>release-v1.2.0</commit>
         <desc>1.2.0 release</desc>
@@ -359,6 +369,11 @@
         <num>latest-v1.X</num>
         <commit>latest-v1.X</commit>
         <desc>latest-v1.X</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.10.0 release</num>
+        <commit>release-v1.10.0</commit>
+        <desc>1.10.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.9.0 release</num>
@@ -429,6 +444,11 @@
         <num>latest-v1.X</num>
         <commit>latest-v1.X</commit>
         <desc>latest-v1.X</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.10.0 release</num>
+        <commit>release-v1.10.0</commit>
+        <desc>1.10.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.9.0 release</num>
@@ -554,6 +574,11 @@
         <num>latest-v1.X</num>
         <commit>latest-v1.X</commit>
         <desc>latest-v1.X</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.6.0">
+        <num>1.4.0 release</num>
+        <commit>release-v1.4.0</commit>
+        <desc>1.4.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.6.0">
         <num>1.3.0 release</num>
@@ -828,6 +853,11 @@
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
         <desc>Latest 2.X release</desc>
+      </version>
+      <version flow_version="1.0,2.0" tools_min_version="3.0.0">
+        <num>2.24.0 release</num>
+        <commit>release-v2.24.0</commit>
+        <desc>2.24.0 release</desc>
       </version>
       <version flow_version="1.0,2.0" tools_min_version="3.0.0">
         <num>2.23.0 release</num>
@@ -2039,7 +2069,7 @@
     <uri>https://github.com/cypresssemiconductorco/mtb-hal-cat2</uri>
     <desc>PMG &amp; PSOC&#8482; 4 Hardware Abstraction Layer package, provides a set of APIs to initialize, configure, and use the PMG/PSOC&#8482; 4 MCU resources using the ModusToolbox&#8482; Hardware Abstraction Layer.</desc>
     <category>Core</category>
-    <req_capabilities>cat2</req_capabilities>
+    <req_capabilities>cat2 hal</req_capabilities>
     <versions>
       <version flow_version="1.0,2.0" tools_min_version="2.2.0">
         <num>Latest 2.X release</num>
@@ -2066,7 +2096,7 @@
         <commit>release-v1.0.1</commit>
         <desc>1.0.1 release</desc>
       </version>
-      <version flow_version="1.0,2.0" tools_min_version="2.2.0">
+      <version flow_version="1.0,2.0" tools_min_version="2.2.0" req_capabilities_per_version_v2="cat2 psoc4 hal">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
         <desc>1.0.0 release</desc>
@@ -2427,6 +2457,11 @@
         <desc>Latest 1.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0">
+        <num>1.2.0 release</num>
+        <commit>release-v1.2.0</commit>
+        <desc>1.2.0 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0">
         <num>1.1.0 release</num>
         <commit>release-v1.1.0</commit>
         <desc>1.1.0 release</desc>
@@ -2450,6 +2485,11 @@
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
         <desc>Latest 2.X release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.8.0">
+        <num>2.1.0 release</num>
+        <commit>release-v2.1.0</commit>
+        <desc>2.1.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.8.0">
         <num>2.0.5 release</num>
@@ -4254,7 +4294,7 @@
         <ul>
           <li><a href="https://github.com/Infineon/lin/blob/master/README.md">LIN Middleware Library README.md</a></li>
           <li><a href="https://github.com/Infineon/lin/blob/master/RELEASE.md">LIN Middleware Library RELEASE.md</a></li>
-          <li><a href="https://infineon.github.io/lin/html/modules.html">LIN Middleware Library API reference guide</a></li>
+          <li><a href="https://infineon.github.io/lin/html/index.html">LIN Middleware Library API reference guide</a></li>
         </ul>
     ]]></desc>
     <category>Middleware</category>
@@ -4555,6 +4595,11 @@
         <num>Latest 11.X release</num>
         <commit>latest-v11.X</commit>
         <desc>Latest 11.X release</desc>
+      </version>
+      <version flow_version="1.0,2.0" tools_min_version="3.2.0" req_capabilities_per_version_v2="[capsense, inductive]">
+        <num>11.20.0 release</num>
+        <commit>release-v11.20.0</commit>
+        <desc>11.20.0 release</desc>
       </version>
       <version flow_version="1.0,2.0" tools_min_version="3.2.0" req_capabilities_per_version_v2="[capsense, inductive]">
         <num>11.10.0 release</num>
@@ -5165,17 +5210,17 @@
     <category>Core</category>
     <req_capabilities>std_crypto</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3m6, psc3p6, psc3m7, psc3p7, psc3m8, psc3p8]">
+      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3m6, psc3p6, psc3m7, psc3p7, psc3m8, psc3p8]">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
         <desc>Latest 3.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3m6, psc3p6, psc3m7, psc3p7, psc3m8, psc3p8]">
+      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3m6, psc3p6, psc3m7, psc3p7, psc3m8, psc3p8]">
         <num>v3.2.0 Release</num>
         <commit>release-v3.2.0</commit>
         <desc>v3.2.0 Release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3m6, psc3p6]">
+      <version flow_version="2.0" tools_min_version="3.0.0" req_capabilities_per_version_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3m6, psc3p6]">
         <num>v3.1.0 Release</num>
         <commit>release-v3.1.0</commit>
         <desc>v3.1.0 Release</desc>
@@ -6279,7 +6324,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[cat1, pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[cat1, pse8xxgp, pse8x6, pse8xxgo, pse8x5, pse8x3, pse8x2]">
     <name>LVGL (Graphics Library)</name>
     <id>lvgl</id>
     <uri>https://github.com/lvgl/lvgl</uri>
@@ -6660,10 +6705,15 @@
     <category>Middleware</category>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="[psoc4, cat1, psc3p6, psc3m6, psc3m7, psc3p7, psc3m8, psc3p8]">
+      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="[psoc4, cat1, psc3p6, psc3m6, psc3m7, psc3p7, psc3m8, psc3p8, pse8xxgp, pse8xxgo, pse8x6]">
         <num>Latest 3.X release</num>
         <commit>latest-v3.X</commit>
         <desc>Latest 3.X Release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="[psoc4, cat1, psc3p6, psc3m6, psc3m7, psc3p7, psc3m8, psc3p8, pse8xxgp, pse8xxgo, pse8x6]">
+        <num>3.8.0 release</num>
+        <commit>release-v3.8.0</commit>
+        <desc>3.8.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="[psoc4, cat1, psc3p6, psc3m6, psc3m7, psc3p7, psc3m8, psc3p8]">
         <num>3.7.0 release</num>
@@ -6799,12 +6849,12 @@
     <category>Peripheral</category>
     <req_capabilities>mcu_gp spi</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.7.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
         <desc>1.0.0 release</desc>
@@ -6861,27 +6911,27 @@
     <category>Peripheral</category>
     <req_capabilities>hal i2c</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
         <desc>1.0.0 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.1.0">
+      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="hal">
         <num>Latest 0.X release</num>
         <commit>latest-v0.X</commit>
         <desc>Latest 0.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.1.0">
+      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="hal">
         <num>0.5.1 release</num>
         <commit>release-v0.5.1</commit>
         <desc>0.5.1 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.1.0">
+      <version flow_version="2.0" tools_min_version="3.1.0" req_capabilities_per_version_v2="hal">
         <num>0.5.0 release</num>
         <commit>release-v0.5.0</commit>
         <desc>0.5.0 release</desc>
@@ -6897,22 +6947,22 @@
     ]]></desc>
     <category>Peripheral</category>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.1.0 release</num>
         <commit>release-v1.1.0</commit>
         <desc>1.1.0 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.0.1 release</num>
         <commit>release-v1.0.1</commit>
         <desc>1.0.1 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
         <desc>1.0.0 release</desc>
@@ -7556,6 +7606,11 @@
         <desc>Latest 1.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[psc3p2, psc3m3, psc3m5, psc3p5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+        <num>1.5.0 release</num>
+        <commit>release-v1.5.0</commit>
+        <desc>1.5.0 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.5.0" req_capabilities_per_version_v2="[psc3p2, psc3m3, psc3m5, psc3p5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>1.4.0 release</num>
         <commit>release-v1.4.0</commit>
         <desc>1.4.0 release</desc>
@@ -7800,17 +7855,17 @@
     <category>Middleware</category>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
         <desc>Latest 2.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.700 release</num>
         <commit>release-v2.3.700</commit>
         <desc>2.3.700 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.500 release</num>
         <commit>release-v2.3.500</commit>
         <desc>2.3.500 release</desc>
@@ -7847,7 +7902,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]" type="device_support">
+  <middleware req_capabilities_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]" type="device_support">
     <name>ifx-tf-m</name>
     <id>ifx-tf-m</id>
     <uri>https://github.com/Infineon/ifx-tf-m</uri>
@@ -7855,17 +7910,17 @@
     <category>Middleware</category>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
         <desc>Latest 2.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.700 release</num>
         <commit>release-v2.3.700</commit>
         <desc>2.3.700 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.500 release</num>
         <commit>release-v2.3.500</commit>
         <desc>2.3.500 release</desc>
@@ -7882,7 +7937,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]" type="device_support">
+  <middleware req_capabilities_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]" type="device_support">
     <name>ifx-tf-m-port</name>
     <id>ifx-tf-m-port</id>
     <uri>https://github.com/Infineon/ifx-tf-m-port</uri>
@@ -7890,17 +7945,17 @@
     <category>Middleware</category>
     <req_capabilities/>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
         <desc>Latest 2.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.700 release</num>
         <commit>release-v2.3.700</commit>
         <desc>2.3.700 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[epc2, epc3, epc4] [pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
         <num>2.3.500 release</num>
         <commit>release-v2.3.500</commit>
         <desc>2.3.500 release</desc>
@@ -7917,7 +7972,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
     <name>ifx-tf-psa-crypto</name>
     <id>ifx-tf-psa-crypto</id>
     <uri>https://github.com/Infineon/ifx-tf-psa-crypto</uri>
@@ -7942,7 +7997,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
+  <middleware req_capabilities_v2="[pse8xxgm, pse8xxgo, pse8xxgp, pse8x6, pse8x2, pse8x3, pse8x5, psc3p6, psc3m6, psc3p7, psc3m7, psc3p8, psc3m8]">
     <name>ifx-tf-psa-port</name>
     <id>ifx-tf-psa-port</id>
     <uri>https://github.com/Infineon/ifx-tf-psa-port</uri>
@@ -8217,7 +8272,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>touch-ctp-ft6146-m00</name>
     <id>touch-ctp-ft6146-m00</id>
     <uri>https://github.com/Infineon/touch-ctp-ft6146-m00</uri>
@@ -8244,7 +8299,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>touch-ctp-ft3268</name>
     <id>touch-ctp-ft3268</id>
     <uri>https://github.com/Infineon/touch-ctp-ft3268</uri>
@@ -8271,7 +8326,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>display-amoled-co5300</name>
     <id>display-amoled-co5300</id>
     <uri>https://github.com/Infineon/display-amoled-co5300</uri>
@@ -8303,7 +8358,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>touch-ctp-gt911</name>
     <id>touch-ctp-gt911</id>
     <uri>https://github.com/Infineon/touch-ctp-gt911</uri>
@@ -8331,7 +8386,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>display-dsi-waveshare-7-0-lcd-c</name>
     <id>display-dsi-waveshare-7-0-lcd-c</id>
     <uri>https://github.com/Infineon/display-dsi-waveshare-7-0-lcd-c</uri>
@@ -8358,7 +8413,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>touch-ctp-ili2511</name>
     <id>touch-ctp-ili2511</id>
     <uri>https://github.com/Infineon/touch-ctp-ili2511</uri>
@@ -8386,7 +8441,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>display-tft-ek79007ad3</name>
     <id>display-tft-ek79007ad3</id>
     <uri>https://github.com/Infineon/display-tft-ek79007ad3</uri>
@@ -8413,7 +8468,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>touch-ctp-ft5406</name>
     <id>touch-ctp-ft5406</id>
     <uri>https://github.com/Infineon/touch-ctp-ft5406</uri>
@@ -8440,7 +8495,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware req_capabilities_v2="[pse8xxgp, pse8x6]">
+  <middleware req_capabilities_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>display-dsi-waveshare-4-3-lcd</name>
     <id>display-dsi-waveshare-4-3-lcd</id>
     <uri>https://github.com/Infineon/display-dsi-waveshare-4-3-lcd</uri>
@@ -8538,6 +8593,11 @@
         <desc>Latest 1.X release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0">
+        <num>1.9.700 release</num>
+        <commit>release-v1.9.700</commit>
+        <desc>1.9.700 release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0">
         <num>1.9.500 release</num>
         <commit>release-v1.9.500</commit>
         <desc>1.9.500 release</desc>
@@ -8556,6 +8616,11 @@
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0">
+        <num>1.9.700 release</num>
+        <commit>release-v1.9.700</commit>
+        <desc>1.9.700 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0">
         <num>1.9.600 release</num>
@@ -8579,6 +8644,11 @@
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
+      </version>
+      <version flow_version="2.0" tools_min_version="3.7.0">
+        <num>1.5.0 release</num>
+        <commit>release-v1.5.0</commit>
+        <desc>1.5.0 release</desc>
       </version>
       <version flow_version="2.0" tools_min_version="3.7.0">
         <num>1.4.0 release</num>
@@ -8644,7 +8714,7 @@
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>audio-codec-tlv320dac3100</name>
     <id>audio-codec-tlv320dac3100</id>
     <uri>https://github.com/Infineon/audio-codec-tlv320dac3100</uri>
@@ -8678,12 +8748,12 @@
     <category>Peripheral</category>
     <req_capabilities>mcu_gp hal</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>Latest 2.X release</num>
         <commit>latest-v2.X</commit>
         <desc>Latest 2.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>2.0.0 release</num>
         <commit>release-v2.0.0</commit>
         <desc>2.0.0 release</desc>
@@ -8715,17 +8785,17 @@
     <category>Peripheral</category>
     <req_capabilities>mcu_gp i2c</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.1.0 release</num>
         <commit>release-v1.1.0</commit>
         <desc>1.1.0 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
         <desc>1.0.0 release</desc>
@@ -8742,17 +8812,17 @@
     <category>Peripheral</category>
     <req_capabilities>dma i2c</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>Latest 0.X release</num>
         <commit>latest-v0.X</commit>
         <desc>Latest 0.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>0.5.1 release</num>
         <commit>release-v0.5.1</commit>
         <desc>0.5.1 release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>0.5.0 release</num>
         <commit>release-v0.5.0</commit>
         <desc>0.5.0 release</desc>
@@ -8834,12 +8904,12 @@
     <category>Graphics</category>
     <req_capabilities>gfx</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
         <desc>1.0.0 release</desc>
@@ -8861,19 +8931,19 @@
     <category>Graphics</category>
     <req_capabilities>gfx i2c</req_capabilities>
     <versions>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>Latest 1.X release</num>
         <commit>latest-v1.X</commit>
         <desc>Latest 1.X release</desc>
       </version>
-      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6]">
+      <version flow_version="2.0" tools_min_version="3.6.0" req_capabilities_per_version_v2="[pse8xxgp, pse8x6, pse8x5, pse8x3, pse8x2]">
         <num>1.0.0 release</num>
         <commit>release-v1.0.0</commit>
         <desc>1.0.0 release</desc>
       </version>
     </versions>
   </middleware>
-  <middleware>
+  <middleware req_capabilities_v2="[pse8xxgp, pse8xxgo, pse8x6, pse8x5, pse8x3, pse8x2]">
     <name>image-jpeg-codec</name>
     <id>image-jpeg-codec</id>
     <uri>https://github.com/Infineon/image-jpeg-codec</uri>

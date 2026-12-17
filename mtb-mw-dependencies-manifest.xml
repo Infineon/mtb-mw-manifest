@@ -306,6 +306,31 @@
         </dependees>
       </version>
       <version>
+        <commit>release-v1.10.0</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+          <dependee>
+            <id>core-make</id>
+            <commit>release-v3.10.0</commit>
+          </dependee>
+          <dependee>
+            <id>async-transfer</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
         <commit>release-v1.9.0</commit>
         <dependees>
           <dependee>
@@ -594,7 +619,32 @@
           </dependee>
           <dependee>
             <id>device-db</id>
-            <commit>release-v4.42.0</commit>
+            <commit>release-v4.43.0</commit>
+          </dependee>
+          <dependee>
+            <id>core-make</id>
+            <commit>release-v3.10.0</commit>
+          </dependee>
+          <dependee>
+            <id>async-transfer</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>release-v1.2.1</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v1.3.0</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>release-v4.43.0</commit>
           </dependee>
           <dependee>
             <id>core-make</id>
@@ -619,7 +669,7 @@
           </dependee>
           <dependee>
             <id>device-db</id>
-            <commit>release-v4.42.0</commit>
+            <commit>release-v4.43.0</commit>
           </dependee>
           <dependee>
             <id>core-make</id>
@@ -692,6 +742,31 @@
     <versions>
       <version>
         <commit>latest-v1.X</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+          <dependee>
+            <id>core-make</id>
+            <commit>release-v3.10.0</commit>
+          </dependee>
+          <dependee>
+            <id>async-transfer</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v1.10.0</commit>
         <dependees>
           <dependee>
             <id>cmsis</id>
@@ -997,6 +1072,31 @@
     <versions>
       <version>
         <commit>latest-v1.X</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+          <dependee>
+            <id>core-make</id>
+            <commit>release-v3.10.0</commit>
+          </dependee>
+          <dependee>
+            <id>async-transfer</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>latest-v1.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v1.4.0</commit>
         <dependees>
           <dependee>
             <id>cmsis</id>
@@ -1767,6 +1867,19 @@
     <versions>
       <version>
         <commit>latest-v2.X</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>latest-v6.X</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>latest-v4.X</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v2.24.0</commit>
         <dependees>
           <dependee>
             <id>cmsis</id>
@@ -6195,7 +6308,28 @@
           </dependee>
           <dependee>
             <id>device-db</id>
-            <commit>release-v4.41.0</commit>
+            <commit>release-v4.43.0</commit>
+          </dependee>
+          <dependee>
+            <id>mtb-srf</id>
+            <commit>release-v1.2.1</commit>
+          </dependee>
+          <dependee>
+            <id>crypto-suite-psc3</id>
+            <commit>release-v6.1.2</commit>
+          </dependee>
+        </dependees>
+      </version>
+      <version>
+        <commit>release-v1.3.0</commit>
+        <dependees>
+          <dependee>
+            <id>cmsis</id>
+            <commit>release-v6.1.1</commit>
+          </dependee>
+          <dependee>
+            <id>device-db</id>
+            <commit>release-v4.43.0</commit>
           </dependee>
           <dependee>
             <id>mtb-srf</id>
